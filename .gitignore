@@ -11,6 +11,12 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
+HololensBuild/
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
 *.log
 
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
@@ -123,3 +129,6 @@ ehthumbs.db
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+/Build/
+/HololensBuild/

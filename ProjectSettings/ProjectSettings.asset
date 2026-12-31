@@ -687,11 +687,11 @@ PlayerSettings:
   m_MobileRenderingPath: 1
   metroPackageName: PSE_Rehabilitation
   metroPackageVersion: 
-  metroCertificatePath: 
+  metroCertificatePath: Assets/WSATestCertificate.pfx
   metroCertificatePassword: 
-  metroCertificateSubject: 
-  metroCertificateIssuer: 
-  metroCertificateNotAfter: 0000000000000000
+  metroCertificateSubject: DefaultCompany
+  metroCertificateIssuer: DefaultCompany
+  metroCertificateNotAfter: 0069b9189a95de01
   metroApplicationDescription: PSE_Rehabilitation
   wsaImages: {}
   metroTileShortName: 
@@ -710,6 +710,7 @@ PlayerSettings:
   platformCapabilities:
     WindowsStoreApps:
       SpatialPerception: True
+      WebCam: True
       Microphone: True
   metroTargetDeviceFamilies: {}
   metroFTAName: 
